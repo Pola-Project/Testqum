@@ -1,0 +1,88 @@
+{
+  "DB": {
+    "materials": [
+      {
+        "name": "قوم زبر",
+        "price": 5000,
+        "phone": ""
+      },
+      {
+        "name": "قوم نەرم",
+        "price": 11000,
+        "phone": ""
+      },
+      {
+        "name": "زیخ",
+        "price": 10,
+        "phone": ""
+      }
+    ],
+    "sales": [
+      {
+        "id": 1,
+        "material": "قوم زبر",
+        "meters": 20,
+        "price": 5000,
+        "subtotal": 100000,
+        "discount": 0,
+        "total": 100000,
+        "paidAmount": 100000,
+        "remaining": 0,
+        "driver": "محمد احمد",
+        "phone": "",
+        "dest": "سەرقەڵا",
+        "receipt": "",
+        "paid": true,
+        "date": "2026-07-07",
+        "note": ""
+      },
+      {
+        "id": 4,
+        "material": "قوم نەرم",
+        "meters": 18,
+        "price": 11000,
+        "subtotal": 198000,
+        "discount": 0,
+        "total": 198000,
+        "paidAmount": 198000,
+        "remaining": 0,
+        "driver": "محمد",
+        "phone": "07764446468",
+        "dest": "کفری",
+        "receipt": "8658",
+        "date": "2026-07-13",
+        "note": ""
+      }
+    ],
+    "clients": [],
+    "expenses": [
+      {
+        "id": 2,
+        "name": "زاهی ، تەماتە ، ڕۆن ، بامێ ، مامر ، باینجان ، خەیار ، لیمۆ ، زڵق",
+        "price": 25000,
+        "phone": "",
+        "receipt": "",
+        "photo": "",
+        "date": "2026-07-07",
+        "note": ""
+      }
+    ],
+    "labor": [
+      {
+        "id": 3,
+        "name": "احمد محمد",
+        "hours": 9,
+        "price": 13,
+        "total": 117,
+        "phone": "",
+        "paid": true,
+        "date": "2026-07-07",
+        "note": ""
+      }
+    ],
+    "employees": [],
+    "lockedMonths": {},
+    "trash": []
+  },
+  "nextId": 5
+}
